@@ -8,15 +8,15 @@ buildscript {
 
     // Review these on each update of the AGP (com.android.application)
     gradle.extra["securityBoms"] = listOf(
-        "org.bouncycastle:bc-jdk18on-bom:1.86.2",
-        "io.netty:netty-bom:4.2.19.Final",
-        "com.google.guava:guava-bom:33.7.2-jre",
+        "org.bouncycastle:bc-jdk18on-bom:1.87",
+        "io.netty:netty-bom:4.2.21.Final",
+        "com.google.guava:guava-bom:33.8.0-jre",
     )
     gradle.extra["securityPatches"] = listOf(
         "org.apache.httpcomponents:httpmime:4.5.14",
         "org.apache.httpcomponents:httpclient:4.5.14",
         "org.apache.commons:commons-compress:1.28.0",
-        "org.apache.commons:commons-lang3:3.21.0",
+        "org.apache.commons:commons-lang3:3.22.0",
         "com.google.protobuf:protobuf-java:4.36.2",
         "com.google.protobuf:protobuf-kotlin:4.36.2",
         "org.jdom:jdom2:2.0.6.1",
