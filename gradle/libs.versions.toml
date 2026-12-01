@@ -18,11 +18,11 @@ junit = "4.13.2"
 
 kotlinx-coroutines = "1.11.0"
 
-ktor-client = "3.6.0"
+ktor-client = "3.6.2"
 
 material = "1.14.0"
 
-mockk = "1.14.11"
+mockk = "1.14.12"
 
 preference-ktx = "1.2.1"
 
